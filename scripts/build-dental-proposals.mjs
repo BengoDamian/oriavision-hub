@@ -8,6 +8,8 @@ const clinics = [
   ['dentar-devoto', 'Dentar Odontología'],
   ['andrade-facal', 'Andrade & Facal'],
   ['altum-dental', 'Altum Dental'],
+  ['croid', 'CROID'],
+  ['dental-caballito', 'Dental Caballito'],
 ];
 
 async function renderDirectory(source, destination, slug, clinic) {
