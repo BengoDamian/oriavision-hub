@@ -1,4 +1,31 @@
-# Oriavision
+# Oriavisión · sitio web y soluciones digitales
+
+**Estado:** Sitio público.  
+**Repositorio:** `BengoDamian/oriavision-hub` · Rama: `main` · Público.
+
+Repositorio del sitio de Oriavisión, con servicios, proyectos, recursos, demostraciones de diseño e integraciones. Los trabajos reales se distinguen de los modelos de muestra.
+
+[Sitio público / presentación](https://www.oriavision.com.ar/) · [Caso de estudio técnico](https://github.com/BengoDamian/portfolio/blob/main/case-studies/oriavision.md)
+
+## Funcionalidad y alcance
+
+- Catálogo de servicios y casos de trabajo.
+- Demostraciones visuales por rubro y variantes.
+- SEO técnico, redirecciones, compilación y verificaciones del sitio.
+
+## Tecnologías
+
+HTML, CSS, JavaScript, Next.js, React, TypeScript y Cloudflare Pages.
+
+> La documentación de compilación, rutas y publicación de esta rama se conserva íntegra.
+
+---
+
+## Documentación técnica de la rama
+
+Se conserva la documentación operativa existente a continuación. Las referencias a versiones y estados históricos pertenecen a las iteraciones en que fueron escritas.
+
+## Oriavision
 
 Sitio de Oriavision para Cloudflare Pages. La portada, los servicios, trabajos, inspiración, guías vigentes y páginas legales reproducen la versión 53 del ZIP `oriavision-codigo-completo-v53.zip` del 4 de noviembre de 2026.
 
