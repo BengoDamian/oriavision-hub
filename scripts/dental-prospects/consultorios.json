@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "mikler-odontologia",
+    "name": "Mikler Odontología",
+    "area": "Palermo",
+    "address": "Av. Santa Fe 3546, 1.º 12",
+    "phone": "11 4824-6496",
+    "email": "info@mikler.com.ar",
+    "services": "Implantes, prótesis y cirugía maxilofacial en Palermo.",
+    "logo": "mikler-odontologia.webp"
+  },
+  {
+    "slug": "clinica-dentistry",
+    "name": "Clínica Dental Dentistry",
+    "area": "Colegiales",
+    "address": "Virrey Olaguer y Feliú 2462, 4.º B",
+    "phone": "11 4788-5226",
+    "email": "info@dentistry.com.ar",
+    "services": "Implantología, prótesis y estética dental en Colegiales.",
+    "logo": "clinica-dentistry.webp"
+  },
+  {
+    "slug": "dental-guemes",
+    "name": "Dental Güemes",
+    "area": "San Nicolás",
+    "address": "Florida 165, Galería Güemes, piso 5, oficinas 569 a 572",
+    "phone": "11 4342-6838",
+    "email": "dra-estrugo@dentalguemes.com.ar",
+    "services": "Implantes, rehabilitación oral y ortodoncia en Galería Güemes.",
+    "logo": "dental-guemes.webp"
+  },
+  {
+    "slug": "ortodoncia-salud",
+    "name": "Ortodoncia Salud",
+    "area": "Barrio Norte",
+    "address": "Larrea 958",
+    "phone": "11 5642-1245",
+    "email": "info@ortodonciasalud.com.ar",
+    "services": "Ortodoncia convencional e invisible con la Dra. Daniela Fox.",
+    "logo": "ortodoncia-salud.webp"
+  },
+  {
+    "slug": "dental-plaza",
+    "name": "Dental Plaza",
+    "area": "Flores",
+    "address": "Av. Donato Álvarez 877",
+    "phone": "11 3081-3199",
+    "email": "dentalplazaconsultorio@hotmail.com",
+    "services": "Odontología general, endodoncia y ortodoncia en Flores.",
+    "logo": "dental-plaza.webp"
+  },
+  {
+    "slug": "estetica-dental-parque",
+    "name": "Estética Dental Parque",
+    "area": "Parque Chacabuco",
+    "address": "Cachimayo 1345, 1.º C",
+    "phone": "11 4925-8140",
+    "email": "odontpcovas@hotmail.com",
+    "services": "Blanqueamiento e implantes con la Dra. Patricia Covas.",
+    "logo": null
+  }
+]
