@@ -127,6 +127,8 @@ aside{background:var(--soft);border:1px solid #e8e4e1;border-radius:23px;padding
 .intro{display:flex;flex-direction:column}.pitch{text-align:center;padding:36px 0 0}.eyebrow{font-size:10px}.pitch .eyebrow{justify-content:center}.pitch .eyebrow i{display:none}.intro h1{font-size:clamp(56px,14.5vw,77px);margin:12px 0 17px;line-height:.99}.pitch p{margin:auto;font-size:16px;max-width:34ch;line-height:1.45}.pitch .primary{margin-top:20px;padding:15px 21px}.scene{margin:0;width:108%;max-width:480px;padding:0 0 22px}.slider{margin-top:0}.band .wrap{height:auto;align-items:stretch;padding:18px 0;width:96%}.band .wrap div{flex-direction:column;padding:0 9px;text-align:center;justify-content:flex-start;font-size:12px;line-height:1.35}.band svg{margin:0 0 8px;height:25px;width:25px}.builder{padding:39px 0}.fields{gap:18px 12px}.seg label span{font-size:13px}.seg label{margin-right:4px}.num button{width:34px}.themes button{font-size:13px;margin-right:5px}.themes i{width:17px;height:17px;margin-right:5px}label,legend,.palettes>span{font-size:13px}h2{margin:12px 0 24px}aside{padding:24px 19px}.mini{width:27%}#amount,#finish{font-size:13px}.small{font-size:12px}footer span{display:none}.actions{font-size:13px}footer .wrap{font-size:13px}#summary{font-size:15px}.seg .ico{margin-right:2px;width:12px}}
 @media(max-width:390px){.brand{font-size:16px}.review{padding:7px 10px}.fields{grid-template-columns:1fr}.num button{width:46px}.intro h1{font-size:53px}.pitch p{font-size:15px}.pitch{padding-top:28px}.themes i{width:14px;height:14px}.themes button{font-size:12px}.band .wrap div{font-size:11px}.mini{width:24%}#finish{font-size:12px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+#pedido-wa{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;box-sizing:border-box;width:100%;padding:13px 10px;text-align:center;font:inherit;font-size:clamp(14px,3.8vw,16px);line-height:1.3;font-weight:700;color:white;background:#087452;text-decoration:none;border-radius:32px;margin:16px 0 0;cursor:pointer}#pedido-wa svg{flex:none}#pedido-wa:hover{background:#06553c}#pedido-wa:focus-visible,#copy:focus-visible{outline:3px solid #c15c03;outline-offset:3px}#pedido-wa:not([href]){background:#686d70;cursor:not-allowed}#nota-wa{font-size:13px;color:#47535a;margin:10px auto 0;line-height:1.45;text-align:center;max-width:46ch}button#copy{display:flex;justify-content:center;align-items:center;width:100%;padding:11px 6px;min-height:44px;background:transparent;border:1px solid #a9aeb3;border-radius:32px;color:#27333c;font-weight:bold;font-size:14px;cursor:pointer;margin:14px auto 0;line-height:1.4}button#copy:hover{transform:none;background:#00000008}button#copy:disabled{opacity:.55;cursor:not-allowed}
 </style><body id="inicio">
 <header><div class="wrap bar">
 <a class="brand" href="#inicio"><svg aria-hidden="true" viewBox="0 0 46 44" width="38" height="38"><path fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" d="M9 20V3h19l9 8v9M28 3v9h9M9 28h28v13H9z"/><path d="M2 31V21q0-5 5-5h32q5 0 5 5v13h-7v-7H9v7H2Z" fill="currentColor"/><circle cx="37" cy="21" r="2" fill="white"/></svg>Imprenta Franco</a>
@@ -134,7 +136,7 @@ aside{background:var(--soft);border:1px solid #e8e4e1;border-radius:23px;padding
 </div></header>
 <main>
 <section class="hero"><div class="wrap intro">
-<div class="pitch"><div class="eyebrow"><i></i>Cuadernos personalizados</div><h1>Tu marca,<br><em>en papel.</em></h1><p>Diseñá tu cuaderno, probá distintas tapas y prepará tu pedido de presupuesto.</p>
+<div class="pitch"><div class="eyebrow"><i></i>Cuadernos personalizados</div><h1>Tu marca,<br><em>en papel.</em></h1><p>Diseñá tu cuaderno, probá distintas tapas y pedí presupuesto por WhatsApp.</p>
 <a class="primary" href="#armar">Personalizar cuaderno <svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
 <div class="scene"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 700 600" class="artwork" role="img" aria-label="Cuaderno anillado con diseño de tapa de ejemplo, lápiz y abanico de muestras de color">
 <defs>
@@ -201,12 +203,20 @@ aside{background:var(--soft);border:1px solid #e8e4e1;border-radius:23px;padding
 <aside id="pedido"><div class="cardtop"><div><div class="tiny">Vista previa</div><h3>Tu consulta</h3><div id="amount"></div><div id="finish"></div></div><svg aria-label="Vista previa de la tapa" viewBox="-33 -21 391 502" class="mini"><use xlink:href="#notebook" xmlns:xlink="http://www.w3.org/1999/xlink"/></svg></div>
 <a href="#inicio" class="zoom">Ver tapa en grande <svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
 <div class="note"><div class="tiny">Mensaje para cotizar</div><div id="summary" aria-live="polite"></div></div>
-<button class="primary" id="copy"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8h13v13H8zM4 16H3V3h13v1"/></svg><span>Copiar consulta</span></button>
-<div id="feedback" role="status"></div><p class="small">Muestra ilustrativa. Los valores iniciales son ejemplos. La imprenta confirma las opciones disponibles. Esta página no envía datos ni realiza pedidos.</p>
+<a id="pedido-wa" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-describedby="nota-wa" aria-disabled="true"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3.25 20.8l1.35-4.5A9.2 9.2 0 1 1 8 19.65z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path fill="currentColor" d="M9.2 7.05C8.7 7 7.5 7.4 7.5 9.2c0 2.9 4.45 7.35 7.5 7.35 1.55 0 2.45-1.26 2.28-2.12-.05-.26-2.31-1.43-2.7-1.26-.27.13-.9 1.13-1.23 1.13-.67 0-3.38-2.07-3.38-3.02 0-.36.94-.99.94-1.42 0-.3-.9-2.65-1.13-2.73z"/></svg>Consultar por WhatsApp</a><div id="nota-wa">Se abrirá el chat real de Imprenta Franco con tu consulta lista. Revisala en WhatsApp antes de enviarla.</div><button class="primary" id="copy"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8h13v13H8zM4 16H3V3h13v1"/></svg><span>Copiar consulta</span></button>
+<div id="feedback" role="status"></div><p class="small">Muestra ilustrativa. Los valores iniciales son ejemplos. La imprenta confirma las opciones disponibles. El pedido solo se envía si lo confirmás en WhatsApp.</p>
 </aside></section>
 </main>
 <footer><div class="wrap"><b>Imprenta Franco</b><span>Villa Urquiza · CABA</span><a href="#inicio">Volver arriba <svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></footer>
 <script>
+function syncWhatsApp(valid){
+ const link=document.getElementById("pedido-wa"), message=document.getElementById("summary").textContent.trim();
+ link.removeAttribute("href");link.setAttribute("aria-disabled","true");
+ if(!valid||!message)return;
+ const plain=typeof message.toWellFormed==="function"?message.toWellFormed():message;
+ try{link.href="https://wa.me/5491134878537?text="+encodeURIComponent(plain);link.removeAttribute("aria-disabled")}catch{}
+}
+
 const el=id=>document.getElementById(id),value=id=>el(id).value.trim(),select=key=>document.querySelector('input[name="'+key+'"]:checked').value.toLowerCase(),names=['Órbita','Marea','Prisma'];
 let current=0,revision=0;
 function design(index) {
@@ -233,6 +243,7 @@ function update(){
  el('copy').disabled=!ok;
  el('amount').textContent=ok?q+(q===1?' cuaderno':' cuadernos')+' · '+n+(n===1?' hoja':' hojas'):'Revisá las cantidades';
  el('summary').textContent=ok?'Hola, quisiera cotizar '+q+(q===1?' cuaderno':' cuadernos')+' de '+n+(n===1?' hoja':' hojas')+', con tapa '+t+' y anillado '+b+'.'+(s?'\nMedidas: '+s:'\nMedidas a definir.')+(a?'\nTexto de tapa: '+a:'')+'\nDiseño de referencia: '+names[current]+'.\nGracias.':'Ingresá cantidades enteras mayores que cero.';
+ syncWhatsApp(ok);
 }
 document.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>design(Number(b.dataset.choice)));
 el('prev').onclick=()=>design(current-1);
